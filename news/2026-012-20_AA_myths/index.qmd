@@ -1,6 +1,6 @@
 ---
 title: "Lost in Translation: 10 Myths About Spanish in the United States"
-description: "Ten common myths about Spanish in the United States, examined through history, sociolinguistic research, and demographic data."
+description: "Anika Ajgaonkar debunks ten common myths about Spanish in the United States."
 author:
   - name: Anika Ajgaonkar
 date: 12-20-2026
