@@ -1,0 +1,759 @@
+
+---
+title: "Lost in Translation: 10 Myths About Spanish in the United States"
+description: ""
+author:
+  - name: Anika Ajgaonkar
+date: 12-20-2026
+categories: [undergraduate students, Spanish in the United States]
+image: Anika.jpg
+showImage: false
+draft: false
+toc: true
+editor:
+  mode: source
+format: html
+---
+
+```{=html}
+<style>
+
+/* Purple bold text */
+strong, b {
+  color: #593196 !important;
+}
+
+/* Purple myth headings ONLY */
+h3.myth-heading,
+section.myth-heading > h3 {
+  color: #593196 !important;
+  margin-left: 0;
+}
+
+/* Normal body text within myth sections */
+section.myth-heading {
+  color: #444444;
+}
+
+/* Purple bubbles with white text */
+.reality-label {
+  display: inline-block;
+  background-color: #593196;
+  color: #ffffff !important;
+  font-weight: bold;
+  font-size: 0.9em;
+  padding: 5px 16px;
+  border-radius: 25px;
+  line-height: 1.2;
+}
+
+.reality-label strong,
+.reality-label b {
+  color: #ffffff !important;
+}
+
+/* Reality and Why it matters sections */
+.reality-statement,
+.why-it-matters {
+  margin: 20px 0;
+  padding: 0;
+  color: #444444;
+}
+
+/* Center the bubbles */
+.reality-statement > p:first-child,
+.why-it-matters > p:first-child {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Normal, left-aligned text below bubbles */
+.reality-statement > p:not(:first-child),
+.why-it-matters > p:not(:first-child) {
+  text-align: left;
+  color: #444444;
+}
+
+/* Purple dividers between myths */
+hr.myth-divider {
+  border: 0;
+  border-top: 1px solid #593196;
+  opacity: 0.35;
+  margin: 2rem 0;
+}
+
+/* Small gray source notes */
+.source-note {
+  font-size: 0.75em;
+  color: #777777;
+  line-height: 1;
+  margin-top: 5px;
+}
+
+.source-note p {
+  margin-bottom: 0;
+}
+
+/* Small, single-spaced figure captions */
+figcaption {
+  font-size: 0.75em;
+  line-height: 1;
+  margin-top: 5px;
+}
+
+/* Smaller references */
+.reference-list {
+  font-size: 0.8em;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.reference-list p {
+  margin-bottom: 0.6em;
+}
+
+/* Author section */
+.author-section {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.author-box {
+  flex: 1;
+  min-width: 0;
+  background-color: #593196;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 18px 22px;
+}
+
+.author-box-heading {
+  color: #ffffff !important;
+  font-size: 1em;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+}
+
+.author-box p {
+  color: #ffffff;
+  font-size: 0.8em;
+  line-height: 1.2;
+  font-style: italic;
+  margin: 0;
+}
+
+.author-box strong,
+.author-box b {
+  color: #ffffff !important;
+}
+
+.author-photo {
+  width: 200px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 8px;
+  margin: 0;
+  display: block;
+}
+
+@media (max-width: 576px) {
+  .author-section {
+    flex-direction: column-reverse;
+    gap: 15px;
+  }
+
+  .author-photo {
+    width: 150px;
+  }
+
+  .author-box {
+    padding: 16px;
+  }
+}
+
+/* Purple outlined boxes with overlapping bubbles */
+.reality-statement,
+.why-it-matters {
+  position: relative;
+  border: 1px solid #593196;
+  border-radius: 8px;
+  padding: 22px 18px 16px;
+  margin: 32px 0 24px;
+  background-color: transparent;
+  color: #444444;
+}
+
+/* Position the bubbles over the top border */
+.reality-statement > p:first-child,
+.why-it-matters > p:first-child {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+}
+
+/* Purple bubble styling */
+.reality-label {
+  display: inline-block;
+  background-color: #593196;
+  color: #ffffff !important;
+  font-weight: bold;
+  font-size: 0.9em;
+  padding: 5px 16px;
+  border-radius: 25px;
+  line-height: 1.2;
+}
+
+/* Text inside the outlined boxes */
+.reality-statement > p:not(:first-child),
+.why-it-matters > p:not(:first-child) {
+  text-align: left;
+  color: #444444;
+  margin: 0;
+  padding: 0;
+}
+
+</style>
+
+<div class="author-section">
+  <div class="author-box">
+    <div class="author-box-heading">About the Author</div>
+    <p>
+      Anika Ajgaonkar is an undergraduate student in the Honors College at Rutgers University–New Brunswick, majoring in Political Science and minoring in Medical Ethics and Health Policy. As a multilingual Indian American, she is particularly interested in the relationship between language, cultural identity, and institutional power. Her academic interests include language policy, legal and medical interpretation, and equitable access to public institutions. She developed this article as part of her Honors coursework in Spanish in the United States, bringing an interdisciplinary perspective to the intersection of sociolinguistics, law, and public policy. She plans to pursue a career in law.
+    </p>
+  </div>
+  <img class="author-photo" src="Anika.jpg" alt="Anika Ajgaonkar" />
+</div>
+```
+
+Imagine hearing someone order a meal in Spanish, seeing a bilingual storefront, or watching two friends switch from English to Spanish mid-sentence. Would you assume they cannot speak English? Would you call their Spanish incorrect? And what if someone who identifies as Latino does not speak Spanish at all?
+
+These everyday situations expose a set of assumptions that often pass for common sense. As sociolinguists [Janet M. Fuller and Jennifer Leeman](https://chooser.crossref.org/?doi=10.21832%2FFULLER8281) explain, beliefs about language are also beliefs about the people who speak it. This article examines ten familiar misconceptions, using history, demographic data, and research on language in everyday life to separate what we assume from what the evidence actually tells us.
+
+## PART I: HISTORY & DEMOGRAPHICS
+
+### Myth #1: Spanish is a foreign language in the United States. {.myth-heading}
+
+Spanish is often discussed as if it arrived only with recent immigration. Yet the [history of Spanish in North America](https://doi.org/10.21832/9781788928298) extends centuries before U.S. independence. [St. Augustine, Florida, was established in 1565](https://www.nps.gov/articles/000/cathedral-of-st-augustine-fl.htm), decades before Jamestown. Later, the [Treaty of Guadalupe Hidalgo (1848)](https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo) brought extensive Mexican territories and their inhabitants under U.S. rule.
+
+Not every Spanish-speaking family crossed a border; in many cases, the border moved around them.
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture1.png" alt="Timeline of Spanish in the United States" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px; color: #777777;">
+
+Note. This timeline highlights selected historical events relevant to the presence and development of Spanish in what is now the United States, including Spanish colonization, territorial expansion, and Puerto Rico’s relationship to the United States. Timeline created by the author using historical information from Fuller and Leeman (2020, Chapter 3), the National Park Service, and the National Archives.
+
+</figcaption>
+
+</figure>
+
+<br>
+
+
+::: reality-statement
+[The reality]{.reality-label}
+
+Spanish has a long, complex history within the lands that now constitute the United States.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+Recognizing that history challenges the automatic association of Spanish with foreignness. It does not make Spanish more legitimate than other languages: Indigenous languages long predate both English and Spanish, and European expansion involved dispossession and violence.
+:::
+
+<hr class="myth-divider" />
+
+### Myth #2: Spanish-speaking immigrants refuse to learn English. {.myth-heading}
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture2.png" alt="Adult English language learners" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px;">
+
+Adult learners practice their English skills through Catholic Charities’ English as a Second Language (ESL) program in New Mexico, challenging the misconception that immigrants are unwilling to learn English and highlighting the importance of accessible language-learning opportunities. Image source: Catholic Charities, Archdiocese of Santa Fe, [English as a Second Language Program](https://www.ccasfnm.org/esl.html?utm_source=chatgpt.com)
+
+</figcaption>
+
+</figure>
+
+<br>
+Hearing Spanish in a grocery store tells you which language someone is using in that moment, not all the languages they know. In fact, speaking Spanish at home and being proficient in English are not mutually exclusive.A [Pew Research Center analysis of 2021 census data](https://www.pewresearch.org/short-reads/2023/09/28/8-facts-about-recent-latino-immigrants-to-the-us/) found that about one-quarter of recently arrived Latino immigrants ages five and older were already proficient in English. That figure varies across national-origin groups. English proficiency is also widespread among the broader Latino population: [2024 data published by Pew](https://www.pewresearch.org/short-reads/2025/10/22/key-facts-about-us-latinos/) indicate that 71% of U.S. Latinos ages five and older were English-proficient, compared with 59% in 2000. These are population estimates, not measurements of anyone’s willingness to learn.
+
+Learning a new language takes time and access to opportunities for practice and instruction. [Fuller and Leeman (2020, Chapter 2)](https://doi.org/10.21832/9781788928298) show how English becomes increasingly dominant across immigrant generations. An individual’s current level of English tells us little about their motivation or commitment to the United States.
+
+
+::: reality-statement
+[The reality]{.reality-label}
+
+English acquisition is widespread, and learning English does not require abandoning Spanish.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+Treating language proficiency as a moral test can lead people to mistake barriers to learning for a lack of effort. Supporting accessible English instruction makes more sense than shaming people for using the languages they already know.
+:::
+
+<hr class="myth-divider" />
+
+### Myth #3: Spanish is taking over the United States. {.myth-heading}
+
+More Spanish speakers do not automatically mean less English. Between 2000 and 2024, the U.S. Latino population grew substantially, while the share of Latinos ages five and older speaking Spanish at home fell from 78% to 68%, according to [Pew’s 2025 analysis](https://www.pewresearch.org/short-reads/2025/10/22/key-facts-about-us-latinos/).
+
+The pattern is clearer across generations. A [2017 Pew Research Center report](https://www.pewresearch.org/race-and-ethnicity/2017/12/20/hispanic-identity-fades-across-generations-as-immigrant-connections-fall-away/) found that English dominance rose sharply from immigrant adults to their U.S.-born children and later generations. Sociolinguists call this **intergenerational language shift:** a change in the relative use or proficiency of languages within families and communities over generations.
+
+<br>
+
+```{=html}
+<p style="text-align: center; color: #593196; font-weight: bold;">
+English Dominance Across Generations Among U.S. Hispanic Adults
+</p>
+```
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture3.png" alt="English dominance across generations" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px; color: #777777;">
+
+Note. The figure shows the share of self-identified Hispanic adults classified as English dominant across generations in the United States. Data from Lopez, Gonzalez-Barrera, and López (2017). “English dominant” refers to respondents who primarily use English and have limited ability to speak Spanish. Percentages are rounded.
+
+</figcaption>
+<br>
+
+</figure>
+
+::: reality-statement
+[The reality]{.reality-label}
+
+Spanish remains widely used, but English retains a dominant position. The survival of Spanish across generations is not guaranteed.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+Population growth and language maintenance are different. [Ethnolinguistic vitality](https://doi.org/10.21832/9781788928298), or the capacity of a linguistic community to maintain its language over time, depends on demographic concentration, social prestige, and institutional support, not simply the number of people who identify with a community.
+:::
+
+<hr class="myth-divider" />
+
+## PART II: LANGUAGE & IDENTITY
+
+### Myth #4: You have to speak Spanish to be truly Latino. {.myth-heading}
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture4.jpg" alt="Yo Sabo bilingual card game" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px;">
+
+The bilingual card game Yo Sabo, created by Jessica Rosales and Carlos Torres, reclaims a label often associated with language shaming, transforming it into a playful opportunity for young Latinos to strengthen their Spanish skills and reconnect with their cultural heritage. Photo courtesy of Jessica Rosales and Carlos Torres, via [Speak Forward](https://www.speakforwardmag.com/latino-no-sabo-kids-push-back-on-spanish-language-shaming/?utm_source=chatgpt.com)(2025).
+
+</figcaption>
+
+</figure>
+<br>
+Young Latino heritage speakers are sometimes called no sabo kids when their Spanish does not meet others’ expectations. The expression illustrates linguistic analogy: applying a regular grammatical pattern to an irregular form.
+
+For example:
+
+- *Hablar* ('to speak') → *Yo hablo* ('I speak')
+- *Comer* ('to eat') → *Yo como* ('I eat')
+- *Saber* ('to know') → *Yo sabo*? ('I know')
+
+Although the conventional form is *yo sé*, the reasoning behind *yo sabo* is understandable. It is similar to an English-speaking child saying 'goed' instead of 'went'.
+
+In a [2023 Pew Research Center report](https://www.pewresearch.org/race-and-ethnicity/2023/09/20/latinos-views-of-and-experiences-with-the-spanish-language/), 78% of Latino adults said Spanish was not necessary to be considered Latino. At the same time, 65% considered it very or extremely important for future generations to speak Spanish.
+
+These views can coexist: language can be a cherished connection to heritage without becoming an entrance exam for belonging. [Fuller and Leeman (2020, Chapters 5–6)](https://doi.org/10.21832/9781788928298) describe identity as socially constructed and negotiated through relationships, practices, and interactions. No single linguistic skill captures all of that.
+<br>
+
+::: reality-statement
+[The reality]{.reality-label}
+
+Latino identity is diverse. Spanish may be central to someone’s identity, but fluency is not a prerequisite for belonging.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+Among Latino adults who spoke little or no Spanish, 54% reported that another Latino had made them feel bad about it, according to the same Pew report. Language shaming can discourage the very practice that supports language learning. Encouragement leaves room for both cultural pride and different linguistic experiences.
+:::
+
+<hr class="myth-divider" />
+
+### Myth #5: There is one correct way to speak Spanish. {.myth-heading}
+
+What would you ask for if you wanted a drinking straw?
+
+Depending on where you are from, your answer might be popote, pajilla, calimete, sorbeto, or absorbente. All five are documented regional terms in [Andre Moskowitz’s comparative vocabulary survey](https://www.academia.edu/5572412/1999_ATA_Annual_Conference_Proceedings_Topics_in_Spanish_Lexical_Dialectology_Food_and_Drink). When speakers meet in the United States, these words reflect different regional histories, not a ranking of correctness.
+
+```{=html}
+<p style="text-align: center; color: #593196; font-weight: bold;">
+One Object, Five Words
+</p>
+```
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture5.png" alt="Regional Spanish words for a drinking straw" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px; color: #777777;">
+
+Note. Illustration created by Anika Ajgaonkar using vocabulary documented by Moskowitz (1999, Section D1). These terms are illustrative of regional variation and are not necessarily exclusive to particular countries.
+
+</figcaption>
+
+</figure>
+
+<br>
+Pronunciation varies too. [Research on Spanish /s/ variation](https://doi.org/10.3390/languages7020077) documents systematic patterns of retention, weakening, and deletion. A speaker who pronounces the word los as \[loh\] is not necessarily forgetting how the word is supposed to sound. They may be following a recognizable pronunciation pattern within their linguistic community.
+
+The belief that prestigious ways of speaking are inherently more correct than others is known as **standard language ideology**. As [Fuller and Leeman (2020, Chapter 4)](https://doi.org/10.21832/9781788928298) explain, the social prestige of a language variety is frequently connected to the power and status of its speakers rather than to any inherent linguistic superiority. Written standards have practical uses, particularly in formal education and professional communication, but their existence does not make other varieties defective.
+
+
+::: reality-statement
+[The reality]{.reality-label}
+
+All natural dialects have systematic structures; none is inherently linguistically inferior to another.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+When we treat a regional pronunciation as a sign of ignorance, we risk judging the speaker’s intelligence rather than understanding their linguistic background.
+:::
+
+<hr class="myth-divider" />
+
+### Myth #6: Spanglish is broken Spanish. {.myth-heading}
+
+<figure style="float: right; width: 260px; max-width: 45%; margin: 0 0 15px 25px; text-align: center;">
+
+<img src="Picture6.png" alt="Spanglish literary illustration" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1.1; margin-top: 5px; text-align: left;">
+
+An illustration inspired by Ilan Stavans’s Spanglish translation of Miguel de Cervantes’s Don Quixote, demonstrating how bilingual expression can serve as a medium for literary creativity and cultural identity. Image source: [“In Defense of Spanglish,” Amherst Magazine (2023)](https://www.amherst.edu/news/magazine/issues/2023-spring/in-defense-of-spanglish?utm_source=chatgpt.com).
+
+</figcaption>
+
+</figure>
+
+<br>
+Consider the following sentence:
+
+*“I’ll call you later, porque ahora estoy trabajando.”*
+
+Switching between English and Spanish within a conversation is called **code-switching**. Speakers may switch languages to quote someone, express a feeling, accommodate a listener, or communicate an identity. Switching does not necessarily mean that they lack a word in either language.
+
+In [Kendra Dickinson’s 2023 study of English–Spanish memes](https://doi.org/10.3390/languages8040231), switches into Spanish helped represent family voices and relationships, particularly those involving parents. The language choices contributed to a shared sense of Latino identity rather than merely filling gaps in vocabulary.
+
+[Fuller and Leeman (2020, Chapter 10)](https://doi.org/10.21832/9781788928298) also explain that language contact and borrowing are normal, widespread processes. English borrowed ranch from Spanish; Spanish borrowed fútbol from English.
+
+The label Spanglish itself is debated among linguists. [Ricardo Otheguy and Nancy Stern (2011)](https://doi.org/10.1177/1367006910379298) argue that calling everyday U.S. Spanish “Spanglish” can exaggerate its difference from other Spanish varieties and reinforce stigma. Meanwhile, [Ana Celia Zentella (2016)](https://doi.org/10.1075/ihll.11.01zen) argues that reclaiming the term can recognize bilingual speakers’ distinctive social experiences.
+
+Despite their disagreement over terminology, both perspectives challenge the assumption that Spanish spoken in the United States is linguistically inferior. Their debate instead highlights the power of linguistic labels to shape how speakers and their communities are perceived.
+<br>
+::: reality-statement
+[The reality]{.reality-label}
+
+Bilingual speech is not inherently deficient. Code-switching is a meaningful, often patterned linguistic practice, and the term **Spanglish** carries different meanings for different people.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+Recognizing the complexity of bilingual speech makes it possible to support new linguistic skills without requiring people to reject the ways they already communicate.
+:::
+
+<hr class="myth-divider" />
+
+### Myth #7: Bilingualism is valued equally, regardless of who speaks it. {.myth-heading}
+
+<figure style="float: left; width: 300px; max-width: 45%; margin: 0 25px 15px 0; text-align: center;">
+
+<img src="Picture7.jpg" alt="Differential valuation of bilingualism" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1.1; margin-top: 5px; text-align: left;">
+
+Bilingualism is not always valued equally. While some students are praised for learning a second language, others face discrimination for speaking their heritage language, reflecting the influence of race and social identity on perceptions of linguistic ability. Image source: Anna Bennett, [“Valuing Languages Differently is Discrimination,”](https://medium.com/latinxed/valuing-languages-differently-is-discrimination-93f8f1228d66) LatinxEd (2018).
+
+</figcaption>
+
+</figure>
+<br>
+Imagine two employees who both speak English and Spanish. One is praised for learning an additional language; the other is told that using their home language sounds unprofessional.
+
+The skill is similar, but the social judgments differ.
+
+This illustrates **differential bilingualism**: the value attributed to multilingualism can depend on who is speaking, their perceived background, and the setting.
+
+[Jane Hill’s research on Mock Spanish](https://doi.org/10.1525/aa.1998.100.3.680) examines how joking uses of Spanish by some English-speaking Americans can convey humor or informality, while actual Spanish-speaking communities may encounter negative judgments about their language. This does not mean that every joke or borrowed word is discriminatory. The point is that identical or comparable linguistic practices can carry different social consequences.
+
+[Fuller and Leeman (2020, Chapters 4–5 and 7)](https://doi.org/10.21832/9781788928298) connect these patterns to **racialization**, the process of attaching racial meanings to social and linguistic practices. An accent, language choice, or way of pronouncing a name can become associated with assumptions about someone’s education, nationality, intelligence, or social status. Consequently, celebrating bilingualism does not necessarily mean that society values all bilingual speakers equally.
+
+::: reality-statement
+[The reality]{.reality-label}
+
+The perceived value of bilingualism is shaped by social status, racialized expectations, and context, not language ability alone.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+If institutions celebrate bilingualism, they should also recognize and support the people who bring those abilities with them, rather than rewarding the skill only when it is associated with certain speakers.
+:::
+
+<hr class="myth-divider" />
+
+## PART III: EDUCATION & PUBLIC INSTITUTIONS
+
+### Myth #8: English-only education is the best way to teach children English. {.myth-heading}
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture8.png" alt="Dual-language immersion classroom" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px;">
+
+First-grade students participate in a dual-language immersion program at Community Park School in Princeton, New Jersey, demonstrating how Spanish can serve as a medium of academic instruction rather than a barrier to learning English. Image source: Princeton Public Schools, via Patch (February 18, 2016).
+
+</figcaption>
+
+</figure>
+
+It may sound intuitive that more English instruction always leads to better English. But children can learn English while continuing to develop Spanish.
+
+**Additive bilingualism** means gaining a new language while maintaining and developing the first. **Subtractive bilingualism**, in contrast, describes situations where the new language comes at the expense of the existing one.
+
+A [2015 study by Rachel Valentino and Sean Reardon](https://doi.org/10.3102/0162373715573310) compared four instructional models in a large urban U.S. school district. English language arts scores in bilingual programs increased at least as quickly as in English immersion, and in some cases faster. Results varied by program and subject, so the findings do not establish that every bilingual program outperforms every English-focused program.
+
+[Brian Collins (2014)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4171734/) followed 163 Latino children from kindergarten through second grade. Children in classrooms using both Spanish and English were the only group in that study to reach age-appropriate academic proficiency in both languages.
+
+[Fuller and Leeman (2020, Chapter 9)](https://doi.org/10.21832/9781788928298) explain why it is important to distinguish programs designed to transition students to English from those aiming for long-term bilingualism and biliteracy.
+
+<br>
+
+```{=html}
+<p style="text-align: center; color: #593196; font-weight: bold;">
+Two Different Goals for Language Education
+</p>
+```
+
+| Subtractive orientation | Additive orientation |
+|------------------------------------|------------------------------------|
+| Spanish is used less as English develops. | Spanish continues to develop alongside English. |
+| English acquisition is the primary linguistic objective. | Proficiency and literacy in both languages are objectives. |
+| The home language may gradually be displaced. | The home language is actively supported. |
+
+::: source-note
+Note. Conceptual comparison based on Fuller and Leeman (2020, Chapter 9). Program goals are distinct from actual individual outcomes.
+:::
+
+<br>
+
+::: reality-statement
+[The reality]{.reality-label}
+
+Well-designed bilingual programs can support English achievement while preserving students’ home-language development.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+The question is not only how quickly a child learns English, but also whether they can continue to communicate with family, study challenging material, and develop literacy in both languages.
+
+
+:::
+
+<hr class="myth-divider" />
+
+### Myth #9: Anyone who speaks two languages can be an interpreter. {.myth-heading}
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture9.png" alt="Professional medical interpreter" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px;">
+
+Professional medical interpreters facilitate communication between patients and healthcare providers, drawing on specialized training in medical terminology, accurate interpretation, and professional ethics. Photo credit: Nick Gould, Moffitt Cancer Center (2023).
+
+</figcaption>
+
+</figure>
+
+<br>
+
+A patient needs to understand a new medication, a consent form, or a diagnosis. Being conversationally fluent in Spanish and English is valuable, but interpreting medical information accurately demands additional skills: specialized vocabulary, confidentiality, impartiality, and the ability to convey meaning without adding or omitting important details.
+
+In a [2012 study of 57 pediatric emergency department encounters](https://pubmed.ncbi.nlm.nih.gov/22424655/), 12% of errors made by professional interpreters had potential clinical consequences, compared with 22% of errors made by ad hoc interpreters. These are shares of interpretation errors, not shares of patients harmed.
+
+A [2024 systematic review](https://doi.org/10.1186/s13690-024-01461-8) found evidence favoring professional interpreters over relatives, while noting variation in study methods and less clear differences when comparing professionals with untrained medical staff. Earlier [research by Karliner and colleagues](https://pubmed.ncbi.nlm.nih.gov/17362215/) also linked professional interpretation to better communication and care.
+
+The distinction between bilingualism and interpreting is particularly important in the United States, where Spanish-speaking patients may encounter institutions that rely on bilingual employees or family members to facilitate communication.
+
+::: reality-statement
+[The reality]{.reality-label}
+
+Bilingualism is a foundation for professional interpretation, not a substitute for demonstrated interpreting competence.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+Access to qualified interpretation is a patient-safety and dignity issue. [New Jersey’s hospital patient-rights guidance](https://nj.gov/health/healthcarequality/patients-families/patient-your-rights/) recognizes access to an interpreter when needed. Institutions should make that access meaningful, not simply assign the nearest bilingual person.
+:::
+
+<hr class="myth-divider" />
+
+## PART IV: LANGUAGE, POWER & PUBLIC LIFE
+
+### Myth #10: U.S. American unity requires everyone to speak only English in public life. {.myth-heading}
+
+<figure style="width: 600px; max-width: 100%; margin: 20px auto; text-align: center;">
+
+<img src="Picture10.png" alt="Multilingual voting signage" style="width: 100%; height: auto;"/>
+
+<figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px;">
+
+Multilingual voting signage in Queens, New York, illustrates how linguistic diversity and American civic participation can coexist. Providing information in multiple languages promotes democratic accessibility without diminishing national identity. Photo credit: Lindsey Nicholson—Education Images/Universal Images Group via Getty Images, featured in Daniel J. Olson’s [“Multilingualism Is an American Tradition. So Is Backlash to It,”](https://time.com/6899172/immigrant-languages-history/?utm_source=chatgpt.com) TIME (March 13, 2024).
+
+</figcaption>
+
+</figure>
+
+<br>
+
+A common language can make communication easier, and English proficiency is useful in the United States. But that does not mean using Spanish in public undermines shared civic life.
+
+This assumption reflects what [Fuller and Leeman (2020, Chapter 4)](https://doi.org/10.21832/9781788928298) call the **one nation–one language ideology**: the idea that national identity and social cohesion depend on a single language.
+
+The policy debate is real. In March 2025, [Executive Order 14224](https://www.govinfo.gov/content/pkg/FR-2025-03-06/html/2025-03694.htm) designated English the official language of the United States at the federal executive level and revoked an earlier language-access executive order. The 2025 order explicitly did not require agencies to change existing services; it is not a general prohibition on Spanish in public life.
+
+The value of a shared language is a distinct question from how institutions serve people who are not yet proficient in it.
+
+Linguist [Richard Ruíz (1984)](https://doi.org/10.1080/08855072.1984.10668464) proposed three orientations that help explain why the same language can produce such different policy responses.
+
+```{=html}
+<p style="text-align: center; color: #593196; font-weight: bold;">
+Language as a Problem, a Right, or a Resource
+</p>
+```
+
+| Orientation | Understanding of language |
+|------------------------------------|------------------------------------|
+| Language as a problem | Treat Spanish as an obstacle to be removed. |
+| Language as a right | Enable participation and protect against exclusion. |
+| Language as a resource | Develop multilingual skills and recognize cultural value. |
+
+::: source-note
+Note. Based on Ruíz (1984) and Fuller and Leeman (2020, Chapter 8).
+:::
+
+<br> 
+
+New Jersey offers two examples. Its [Language Access Law](https://www.nj.gov/humanservices/njnewamericans/language-access/law/) requires covered state executive-branch agencies that directly serve the public to provide certain services and documents in additional languages. Its [State Seal of Biliteracy](https://www.nj.gov/education/standards/worldlang/SealofBiliteracy.shtml) recognizes high school graduates who demonstrate proficiency in English and another language.
+
+Both policies illustrate that participation in American society and multilingualism can coexist.
+
+Viewing language as a resource is valuable, but it is not sufficient by itself. As Fuller and Leeman note, celebrating multilingualism for economic purposes does not necessarily protect the rights or improve the lives of the people who speak minoritized languages. Language access should matter even when it is not profitable.
+
+::: reality-statement
+[The reality]{.reality-label}
+
+A shared public language and meaningful multilingual access are compatible goals. Civic belonging does not require monolingualism.
+:::
+
+::: why-it-matters
+[Why it matters]{.reality-label}
+
+An English learner should not have to postpone understanding a hospital discharge plan or accessing public information until they have mastered English. Communication can be supported now while language learning continues.
+:::
+
+## Beyond the Myths
+
+Across these ten misconceptions, the same pattern emerges: assumptions about Spanish often become assumptions about its speakers.
+
+History challenges the idea that Spanish is foreign; demographic research shows that English acquisition and Spanish maintenance can coexist; linguistic research demonstrates the complexity of regional and bilingual speech. Education and language policy reveal how institutions can either expand or restrict opportunities to use those skills.
+
+The next time you hear Spanish in public, encounter an unfamiliar accent, or see two languages on a sign, consider what you are actually observing—and what you are assuming.
+
+Learning English is an important opportunity, and maintaining Spanish can be one too. We need not choose between the two. A more accurate understanding of language begins with recognizing the people who speak it as full participants in American life.
+
+## References
+
+::: {.reference-list}
+
+Bennett, A. (2018, October 25). Valuing languages differently is discrimination. LatinxEd. <https://medium.com/latinxed/valuing-languages-differently-is-discrimination-93f8f1228d66>
+
+Catholic Charities, Archdiocese of Santa Fe. (n.d.). English as a second language. <https://www.ccasfnm.org/esl.html>
+
+Collins, B. A. (2014). Dual language development of Latino children: Effect of instructional program type and the home and school language environment. Early Childhood Research Quarterly, 29(3), 389–397. <https://doi.org/10.1016/j.ecresq.2014.04.009>
+
+Dickinson, K. V. (2023). What does it meme? English–Spanish codeswitching and enregisterment in virtual social space. Languages, 8(4), Article 231. <https://doi.org/10.3390/languages8040231>
+
+Exec. Order No. 14,224, 90 Fed. Reg. 11363 (2025). <https://www.govinfo.gov/content/pkg/FR-2025-03-06/html/2025-03694.htm>
+
+Flores, G., Abreu, M., Barone, C. P., Bachur, R., & Lin, H. (2012). Errors of medical interpretation and their potential clinical consequences: A comparison of professional versus ad hoc versus no interpreters. Annals of Emergency Medicine, 60(5), 545–553. <https://doi.org/10.1016/j.annemergmed.2012.01.025>
+
+Fuller, J. M., & Leeman, J. (2020). Speaking Spanish in the US: The sociopolitics of language (2nd ed.). Multilingual Matters. <https://doi.org/10.21832/9781788928298>
+
+Gould, N. (2023). \[Photograph of medical interpreter Elisa Díaz assisting a patient at Moffitt Cancer Center\]. Moffitt Cancer Center. <https://www.moffitt.org/endeavor/archive/interpreter-keeps-patients-connected-in-spanish/>
+
+Haner, J., & Lopez, M. H. (2023, September 28). 8 facts about recent Latino immigrants to the U.S. Pew Research Center. <https://www.pewresearch.org/short-reads/2023/09/28/8-facts-about-recent-latino-immigrants-to-the-us/>
+
+Hill, J. H. (1998). Language, race, and white public space. American Anthropologist, 100(3), 680–689. <https://doi.org/10.1525/aa.1998.100.3.680>
+
+Karliner, L. S., Jacobs, E. A., Chen, A. H., & Mutha, S. (2007). Do professional interpreters improve clinical care for patients with limited English proficiency? A systematic review of the literature. Health Services Research, 42(2), 727–754. <https://doi.org/10.1111/j.1475-6773.2006.00629.x>
+
+Lauridsen, I. G., Terkildsen, M. D., & Sørensen, L. U. (2024). A systematic review of whether the number of linguistic errors in medical interpretation is associated with the use of professional vs ad hoc interpreters. Archives of Public Health, 82, Article 235. <https://doi.org/10.1186/s13690-024-01461-8>
+
+Lopez, M. H., Gonzalez-Barrera, A., & López, G. (2017, December 20). Hispanic identity fades across generations as immigrant connections fall away. Pew Research Center. <https://www.pewresearch.org/race-and-ethnicity/2017/12/20/hispanic-identity-fades-across-generations-as-immigrant-connections-fall-away/>
+
+Mora, L., & Lopez, M. H. (2023, September 20). Latinos’ views of and experiences with the Spanish language. Pew Research Center. <https://www.pewresearch.org/race-and-ethnicity/2023/09/20/latinos-views-of-and-experiences-with-the-spanish-language/>
+
+Moskowitz, A. (1999). Topics in Spanish lexical dialectology: Food and drink. In Proceedings of the 40th Annual Conference of the American Translators Association (pp. 275–308). American Translators Association. <https://www.academia.edu/5572412/1999_ATA_Annual_Conference_Proceedings_Topics_in_Spanish_Lexical_Dialectology_Food_and_Drink>
+
+National Archives. (n.d.). Treaty of Guadalupe Hidalgo (1848). <https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo>
+
+National Park Service. (n.d.). Building and rebuilding the Cathedral of St. Augustine. <https://www.nps.gov/articles/000/cathedral-of-st-augustine-fl.htm>
+
+New Jersey Department of Education. (n.d.). New Jersey State Seal of Biliteracy. <https://www.nj.gov/education/standards/worldlang/SealofBiliteracy.shtml>
+
+New Jersey Department of Health. (n.d.). Your rights as a patient. <https://nj.gov/health/healthcarequality/patients-families/patient-your-rights/>
+
+New Jersey Office of New Americans. (n.d.). New Jersey Language Access Law. New Jersey Department of Human Services. <https://www.nj.gov/humanservices/njnewamericans/language-access/law/>
+
+Nicholson, L. (2020). \[Photograph of multilingual early voting signage in Queens, New York\]. Education Images/Universal Images Group via Getty Images. TIME. <https://time.com/6899172/immigrant-languages-history/>
+
+Núñez-Méndez, E. (2022). Variation in Spanish /s/: Overview and new perspectives. Languages, 7(2), Article 77. <https://doi.org/10.3390/languages7020077>
+
+Otheguy, R., & Stern, N. (2011). On so-called Spanglish. International Journal of Bilingualism, 15(1), 85–100. <https://doi.org/10.1177/1367006910379298>
+
+Piña, G., & Martinez, G. (2025, October 22). Key facts about U.S. Latinos. Pew Research Center. <https://www.pewresearch.org/short-reads/2025/10/22/key-facts-about-us-latinos/>
+
+Princeton Public School District. (2016, February 18). Princeton Public Schools tout results of dual language immersion program. Patch. <https://patch.com/new-jersey/princeton/princeton-public-schools-tout-results-dual-language-immersion-program-0>
+
+Ruíz, R. (1984). Orientations in language planning. NABE Journal, 8(2), 15–34. <https://doi.org/10.1080/08855072.1984.10668464>
+
+Speak Forward. (2025, March 31). Latino ‘no sabo kids’ push back on Spanish-language shaming. <https://www.speakforwardmag.com/latino-no-sabo-kids-push-back-on-spanish-language-shaming/>
+
+Stavans, I. (2023, May 12). In defense of Spanglish. Amherst Magazine. <https://www.amherst.edu/news/magazine/issues/2023-spring/in-defense-of-spanglish>
+
+Valentino, R. A., & Reardon, S. F. (2015). Effectiveness of four instructional programs designed to serve English learners: Variation by ethnicity and initial English proficiency. Educational Evaluation and Policy Analysis, 37(4), 612–637. <https://doi.org/10.3102/0162373715573310>
+
+Zentella, A. C. (2016). Spanglish: Language politics vs el habla del pueblo. In R. E. Guzzardo Tamargo, C. M. Mazak, & M. C. Parafita Couto (Eds.), Spanish-English codeswitching in the Caribbean and the US (pp. 11–35). John Benjamins. <https://doi.org/10.1075/ihll.11.01zen>
+
+:::
