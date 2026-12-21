@@ -3,7 +3,7 @@
 
     
 # re-render posts only when a change to the source file is made ----
-freeze: false
+freeze: auto
 
 # enable banner style title blocks ----
 title-block-banner: "#f5f5f5"
