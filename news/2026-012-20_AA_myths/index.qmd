@@ -287,7 +287,7 @@ Adult learners practice their English skills through Catholic Charities’ Engli
 </figure>
 
 <br>
-Hearing Spanish in a grocery store tells you which language someone is using in that moment, not all the languages they know. In fact, speaking Spanish at home and being proficient in English are not mutually exclusive.A [Pew Research Center analysis of 2021 census data](https://www.pewresearch.org/short-reads/2023/09/28/8-facts-about-recent-latino-immigrants-to-the-us/) found that about one-quarter of recently arrived Latino immigrants ages five and older were already proficient in English. That figure varies across national-origin groups. English proficiency is also widespread among the broader Latino population: [2024 data published by Pew](https://www.pewresearch.org/short-reads/2025/10/22/key-facts-about-us-latinos/) indicate that 71% of U.S. Latinos ages five and older were English-proficient, compared with 59% in 2000. These are population estimates, not measurements of anyone’s willingness to learn.
+Hearing Spanish in a grocery store tells you which language someone is using in that moment, not all the languages they know. In fact, speaking Spanish at home and being proficient in English are not mutually exclusive. A [Pew Research Center analysis of 2021 census data](https://www.pewresearch.org/short-reads/2023/09/28/8-facts-about-recent-latino-immigrants-to-the-us/) found that about one-quarter of recently arrived Latino immigrants ages five and older were already proficient in English. That figure varies across national-origin groups. English proficiency is also widespread among the broader Latino population: [2024 data published by Pew](https://www.pewresearch.org/short-reads/2025/10/22/key-facts-about-us-latinos/) indicate that 71% of U.S. Latinos ages five and older were English-proficient, compared with 59% in 2000. These are population estimates, not measurements of anyone’s willingness to learn.
 
 Learning a new language takes time and access to opportunities for practice and instruction. [Fuller and Leeman (2020, Chapter 2)](https://doi.org/10.21832/9781788928298) show how English becomes increasingly dominant across immigrant generations. An individual’s current level of English tells us little about their motivation or commitment to the United States.
 
@@ -357,7 +357,7 @@ Population growth and language maintenance are different. [Ethnolinguistic vital
 
 <figcaption style="font-size: 0.75em; line-height: 1; margin-top: 5px;">
 
-The bilingual card game Yo Sabo, created by Jessica Rosales and Carlos Torres, reclaims a label often associated with language shaming, transforming it into a playful opportunity for young Latinos to strengthen their Spanish skills and reconnect with their cultural heritage. Photo courtesy of Jessica Rosales and Carlos Torres, via [Speak Forward](https://www.speakforwardmag.com/latino-no-sabo-kids-push-back-on-spanish-language-shaming/?utm_source=chatgpt.com)(2025).
+The bilingual card game Yo Sabo, created by Jessica Rosales and Carlos Torres, reclaims a label often associated with language shaming, transforming it into a playful opportunity for young Latinos to strengthen their Spanish skills and reconnect with their cultural heritage. Photo courtesy of Jessica Rosales and Carlos Torres, via [Speak Forward](https://www.speakforwardmag.com/latino-no-sabo-kids-push-back-on-spanish-language-shaming/?utm_source=chatgpt.com) (2025).
 
 </figcaption>
 
@@ -465,6 +465,7 @@ The label Spanglish itself is debated among linguists. [Ricardo Otheguy and Nanc
 
 Despite their disagreement over terminology, both perspectives challenge the assumption that Spanish spoken in the United States is linguistically inferior. Their debate instead highlights the power of linguistic labels to shape how speakers and their communities are perceived.
 <br>
+
 ::: reality-statement
 [The reality]{.reality-label}
 
